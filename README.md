@@ -49,7 +49,7 @@ To use this blueprint in **Spaceflight Simulator** (Android/iOS/PC), follow the 
 
 - [x] Initial launch and atmospheric stability (v1.0)
 - [x] Stage refinement and fuel efficiency (v1.3)
-- [ ] Low Earth Orbit (LEO) testing
+- [x] Low Earth Orbit (LEO) testing
 - [ ] Interplanetary missions and orbital docking
 
 ---
